@@ -1,0 +1,10 @@
+
+form input{
+    border: none;
+    outline: 2px solid #c7c7c7;
+    transition: all 0.8s;
+}
+form input:focus
+{
+    outline: 2px solid blue;
+}
